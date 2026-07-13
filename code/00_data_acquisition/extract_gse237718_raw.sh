@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd "$HOME/Projects/APOE_TGP_scRNA_GSE237718"
+cd "$HOME/Projects/AD_Project"
+mkdir -p results/figs results/tables
 mkdir -p data/raw/GSE237718_RAW logs
 
 if [[ ! -f data/raw/GSE237718_RAW/.extract_complete ]]; then

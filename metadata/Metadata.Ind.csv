@@ -1,57 +1,57 @@
-orig.ident,sample_title,geo_accession,genotype_raw,APOE,Diagnosis,group,Sex,supplementary_file
-S1,GEX_1R,GSM7646113,E2/E3,APOE2,AD,AD_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646113/suppl/GSM7646113_GEX_1R.tar.gz
-S2,GEX_2R,GSM7646114,E3/E3,APOE3,AD,AD_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646114/suppl/GSM7646114_GEX_2R.tar.gz
-S3,GEX_3R,GSM7646115,E3/E4,APOE4,AD,AD_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646115/suppl/GSM7646115_GEX_3R.tar.gz
-S4,GEX_4R,GSM7646116,E2/E3,APOE2,Control,Control_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646116/suppl/GSM7646116_GEX_4R.tar.gz
-S5,GEX_5R,GSM7646117,E3/E3,APOE3,Control,Control_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646117/suppl/GSM7646117_GEX_5R.tar.gz
-S6,GEX_6R,GSM7646118,E3/E4,APOE4,Control,Control_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646118/suppl/GSM7646118_GEX_6R.tar.gz
-S7,GEX_7R,GSM7646119,E2/E3,APOE2,AD,AD_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646119/suppl/GSM7646119_GEX_7R.tar.gz
-S8,GEX_8R,GSM7646120,E3/E3,APOE3,AD,AD_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646120/suppl/GSM7646120_GEX_8R.tar.gz
-S9,GEX_9R,GSM7646121,E4/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646121/suppl/GSM7646121_GEX_9R.tar.gz
-S10,GEX_10R,GSM7646122,E2/E3,APOE2,Control,Control_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646122/suppl/GSM7646122_GEX_10R.tar.gz
-S11,GEX_11R,GSM7646123,E3/E3,APOE3,Control,Control_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646123/suppl/GSM7646123_GEX_11R.tar.gz
-S12,GEX_12R,GSM7646124,E3/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646124/suppl/GSM7646124_GEX_12R.tar.gz
-S13,GEX_13R,GSM7646125,E2/E3,APOE2,AD,AD_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646125/suppl/GSM7646125_GEX_13R.tar.gz
-S14,GEX_14R,GSM7646126,E3/E3,APOE3,AD,AD_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646126/suppl/GSM7646126_GEX_14R.tar.gz
-S15,GEX_15R,GSM7646127,E3/E4,APOE4,AD,AD_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646127/suppl/GSM7646127_GEX_15R.tar.gz
-S17,GEX_17R,GSM7646128,E3/E3,APOE3,Control,Control_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646128/suppl/GSM7646128_GEX_17R.tar.gz
-S18,GEX_18R,GSM7646129,E4/E4,APOE4,Control,Control_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646129/suppl/GSM7646129_GEX_18R.tar.gz
-S19,GEX_19R,GSM7646130,E2/E3,APOE2,AD,AD_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646130/suppl/GSM7646130_GEX_19R.tar.gz
-S20,GEX_20R,GSM7646131,E3/E3,APOE3,AD,AD_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646131/suppl/GSM7646131_GEX_20R.tar.gz
-S21,GEX_21R,GSM7646132,E3/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646132/suppl/GSM7646132_GEX_21R.tar.gz
-S22,GEX_22R,GSM7646133,E2/E3,APOE2,Control,Control_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646133/suppl/GSM7646133_GEX_22R.tar.gz
-S23,GEX_23R,GSM7646134,E3/E3,APOE3,Control,Control_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646134/suppl/GSM7646134_GEX_23R.tar.gz
-S24,GEX_24R,GSM7646135,E3/E4,APOE4,Control,Control_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646135/suppl/GSM7646135_GEX_24R.tar.gz
-S26,GEX_26R,GSM7646136,E3/E3,APOE3,AD,AD_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646136/suppl/GSM7646136_GEX_26R.tar.gz
-S27,GEX_27R,GSM7646137,E3/E4,APOE4,AD,AD_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646137/suppl/GSM7646137_GEX_27R.tar.gz
-S28,GEX_28R,GSM7646138,E2/E3,APOE2,Control,Control_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646138/suppl/GSM7646138_GEX_28R.tar.gz
-S29,GEX_29R,GSM7646139,E3/E3,APOE3,Control,Control_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646139/suppl/GSM7646139_GEX_29R.tar.gz
-S30,GEX_30R,GSM7646140,E4/E4,APOE4,Control,Control_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646140/suppl/GSM7646140_GEX_30R.tar.gz
-S31,GEX_31R,GSM7646141,E2/E3,APOE2,AD,AD_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646141/suppl/GSM7646141_GEX_31R.tar.gz
-S32,GEX_32R,GSM7646142,E3/E3,APOE3,AD,AD_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646142/suppl/GSM7646142_GEX_32R.tar.gz
-S33,GEX_33R,GSM7646143,E4/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646143/suppl/GSM7646143_GEX_33R.tar.gz
-S34,GEX_34R,GSM7646144,E2/E3,APOE2,Control,Control_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646144/suppl/GSM7646144_GEX_34R.tar.gz
-S35,GEX_35R,GSM7646145,E3/E3,APOE3,Control,Control_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646145/suppl/GSM7646145_GEX_35R.tar.gz
-S36,GEX_36R,GSM7646146,E3/E4,APOE4,Control,Control_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646146/suppl/GSM7646146_GEX_36R.tar.gz
-S37,GEX_37R,GSM7646147,E2/E3,APOE2,AD,AD_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646147/suppl/GSM7646147_GEX_37R.tar.gz
-S38,GEX_38R,GSM7646148,E3/E3,APOE3,AD,AD_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646148/suppl/GSM7646148_GEX_38R.tar.gz
-S39,GEX_39R,GSM7646149,E3/E4,APOE4,AD,AD_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646149/suppl/GSM7646149_GEX_39R.tar.gz
-S40,GEX_40R,GSM7646150,E2/E3,APOE2,Control,Control_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646150/suppl/GSM7646150_GEX_40R.tar.gz
-S41,GEX_41R,GSM7646151,E3/E3,APOE3,Control,Control_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646151/suppl/GSM7646151_GEX_41R.tar.gz
-S42,GEX_42R,GSM7646152,E4/E4,APOE4,Control,Control_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646152/suppl/GSM7646152_GEX_42R.tar.gz
-S43,GEX_43R,GSM7646153,E2/E3,APOE2,AD,AD_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646153/suppl/GSM7646153_GEX_43R.tar.gz
-S44,GEX_44R,GSM7646154,E3/E3,APOE3,AD,AD_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646154/suppl/GSM7646154_GEX_44R.tar.gz
-S45,GEX_45R,GSM7646155,E4/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646155/suppl/GSM7646155_GEX_45R.tar.gz
-S46,GEX_46R,GSM7646156,E2/E3,APOE2,Control,Control_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646156/suppl/GSM7646156_GEX_46R.tar.gz
-S47,GEX_47R,GSM7646157,E3/E3,APOE3,Control,Control_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646157/suppl/GSM7646157_GEX_47R.tar.gz
-S48,GEX_48R,GSM7646158,E3/E4,APOE4,Control,Control_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646158/suppl/GSM7646158_GEX_48R.tar.gz
-S49,GEX_49R,GSM7646159,E3/E3,APOE3,AD,AD_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646159/suppl/GSM7646159_GEX_49R.tar.gz
-S50,GEX_50R,GSM7646160,E3/E4,APOE4,AD,AD_APOE4,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646160/suppl/GSM7646160_GEX_50R.tar.gz
-S51,GEX_51R,GSM7646161,E2/E3,APOE2,Control,Control_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646161/suppl/GSM7646161_GEX_51R.tar.gz
-S52,GEX_52R,GSM7646162,E3/E3,APOE3,Control,Control_APOE3,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646162/suppl/GSM7646162_GEX_52R.tar.gz
-S55,GEX_55R,GSM7646163,E3/E3,APOE3,AD,AD_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646163/suppl/GSM7646163_GEX_55R.tar.gz
-S56,GEX_56R,GSM7646164,E3/E4,APOE4,AD,AD_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646164/suppl/GSM7646164_GEX_56R.tar.gz
-S57,GEX_57R,GSM7646165,E2/E3,APOE2,Control,Control_APOE2,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646165/suppl/GSM7646165_GEX_57R.tar.gz
-S58,GEX_58R,GSM7646166,E3/E3,APOE3,Control,Control_APOE3,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646166/suppl/GSM7646166_GEX_58R.tar.gz
-S59,GEX_59R,GSM7646167,E3/E4,APOE4,Control,Control_APOE4,female,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646167/suppl/GSM7646167_GEX_59R.tar.gz
-S60,GEX_60R,GSM7646168,E2/E3,APOE2,AD,AD_APOE2,male,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646168/suppl/GSM7646168_GEX_60R.tar.gz
+orig.ident,sample_title,geo_accession,source_name,tissue,genotype_raw,APOE,Diagnosis,group,Sex,Age,supplementary_file
+S1,GEX_1R,GSM7646113,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646113/suppl/GSM7646113_GEX_1R.tar.gz
+S2,GEX_2R,GSM7646114,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646114/suppl/GSM7646114_GEX_2R.tar.gz
+S3,GEX_3R,GSM7646115,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646115/suppl/GSM7646115_GEX_3R.tar.gz
+S4,GEX_4R,GSM7646116,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646116/suppl/GSM7646116_GEX_4R.tar.gz
+S5,GEX_5R,GSM7646117,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646117/suppl/GSM7646117_GEX_5R.tar.gz
+S6,GEX_6R,GSM7646118,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,Control,Control_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646118/suppl/GSM7646118_GEX_6R.tar.gz
+S7,GEX_7R,GSM7646119,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646119/suppl/GSM7646119_GEX_7R.tar.gz
+S8,GEX_8R,GSM7646120,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646120/suppl/GSM7646120_GEX_8R.tar.gz
+S9,GEX_9R,GSM7646121,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646121/suppl/GSM7646121_GEX_9R.tar.gz
+S10,GEX_10R,GSM7646122,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646122/suppl/GSM7646122_GEX_10R.tar.gz
+S11,GEX_11R,GSM7646123,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646123/suppl/GSM7646123_GEX_11R.tar.gz
+S12,GEX_12R,GSM7646124,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646124/suppl/GSM7646124_GEX_12R.tar.gz
+S13,GEX_13R,GSM7646125,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646125/suppl/GSM7646125_GEX_13R.tar.gz
+S14,GEX_14R,GSM7646126,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646126/suppl/GSM7646126_GEX_14R.tar.gz
+S15,GEX_15R,GSM7646127,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646127/suppl/GSM7646127_GEX_15R.tar.gz
+S17,GEX_17R,GSM7646128,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646128/suppl/GSM7646128_GEX_17R.tar.gz
+S18,GEX_18R,GSM7646129,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,Control,Control_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646129/suppl/GSM7646129_GEX_18R.tar.gz
+S19,GEX_19R,GSM7646130,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646130/suppl/GSM7646130_GEX_19R.tar.gz
+S20,GEX_20R,GSM7646131,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646131/suppl/GSM7646131_GEX_20R.tar.gz
+S21,GEX_21R,GSM7646132,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646132/suppl/GSM7646132_GEX_21R.tar.gz
+S22,GEX_22R,GSM7646133,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646133/suppl/GSM7646133_GEX_22R.tar.gz
+S23,GEX_23R,GSM7646134,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646134/suppl/GSM7646134_GEX_23R.tar.gz
+S24,GEX_24R,GSM7646135,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,Control,Control_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646135/suppl/GSM7646135_GEX_24R.tar.gz
+S26,GEX_26R,GSM7646136,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646136/suppl/GSM7646136_GEX_26R.tar.gz
+S27,GEX_27R,GSM7646137,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646137/suppl/GSM7646137_GEX_27R.tar.gz
+S28,GEX_28R,GSM7646138,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646138/suppl/GSM7646138_GEX_28R.tar.gz
+S29,GEX_29R,GSM7646139,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646139/suppl/GSM7646139_GEX_29R.tar.gz
+S30,GEX_30R,GSM7646140,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,Control,Control_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646140/suppl/GSM7646140_GEX_30R.tar.gz
+S31,GEX_31R,GSM7646141,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646141/suppl/GSM7646141_GEX_31R.tar.gz
+S32,GEX_32R,GSM7646142,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646142/suppl/GSM7646142_GEX_32R.tar.gz
+S33,GEX_33R,GSM7646143,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646143/suppl/GSM7646143_GEX_33R.tar.gz
+S34,GEX_34R,GSM7646144,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646144/suppl/GSM7646144_GEX_34R.tar.gz
+S35,GEX_35R,GSM7646145,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646145/suppl/GSM7646145_GEX_35R.tar.gz
+S36,GEX_36R,GSM7646146,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,Control,Control_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646146/suppl/GSM7646146_GEX_36R.tar.gz
+S37,GEX_37R,GSM7646147,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646147/suppl/GSM7646147_GEX_37R.tar.gz
+S38,GEX_38R,GSM7646148,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646148/suppl/GSM7646148_GEX_38R.tar.gz
+S39,GEX_39R,GSM7646149,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646149/suppl/GSM7646149_GEX_39R.tar.gz
+S40,GEX_40R,GSM7646150,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646150/suppl/GSM7646150_GEX_40R.tar.gz
+S41,GEX_41R,GSM7646151,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646151/suppl/GSM7646151_GEX_41R.tar.gz
+S42,GEX_42R,GSM7646152,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,Control,Control_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646152/suppl/GSM7646152_GEX_42R.tar.gz
+S43,GEX_43R,GSM7646153,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646153/suppl/GSM7646153_GEX_43R.tar.gz
+S44,GEX_44R,GSM7646154,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646154/suppl/GSM7646154_GEX_44R.tar.gz
+S45,GEX_45R,GSM7646155,Brain (temporal cortex),Brain (temporal cortex),E4/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646155/suppl/GSM7646155_GEX_45R.tar.gz
+S46,GEX_46R,GSM7646156,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646156/suppl/GSM7646156_GEX_46R.tar.gz
+S47,GEX_47R,GSM7646157,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646157/suppl/GSM7646157_GEX_47R.tar.gz
+S48,GEX_48R,GSM7646158,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,Control,Control_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646158/suppl/GSM7646158_GEX_48R.tar.gz
+S49,GEX_49R,GSM7646159,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646159/suppl/GSM7646159_GEX_49R.tar.gz
+S50,GEX_50R,GSM7646160,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646160/suppl/GSM7646160_GEX_50R.tar.gz
+S51,GEX_51R,GSM7646161,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646161/suppl/GSM7646161_GEX_51R.tar.gz
+S52,GEX_52R,GSM7646162,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646162/suppl/GSM7646162_GEX_52R.tar.gz
+S55,GEX_55R,GSM7646163,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,AD,AD_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646163/suppl/GSM7646163_GEX_55R.tar.gz
+S56,GEX_56R,GSM7646164,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,AD,AD_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646164/suppl/GSM7646164_GEX_56R.tar.gz
+S57,GEX_57R,GSM7646165,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,Control,Control_APOE2,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646165/suppl/GSM7646165_GEX_57R.tar.gz
+S58,GEX_58R,GSM7646166,Brain (temporal cortex),Brain (temporal cortex),E3/E3,APOE3,Control,Control_APOE3,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646166/suppl/GSM7646166_GEX_58R.tar.gz
+S59,GEX_59R,GSM7646167,Brain (temporal cortex),Brain (temporal cortex),E3/E4,APOE4,Control,Control_APOE4,female,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646167/suppl/GSM7646167_GEX_59R.tar.gz
+S60,GEX_60R,GSM7646168,Brain (temporal cortex),Brain (temporal cortex),E2/E3,APOE2,AD,AD_APOE2,male,,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7646nnn/GSM7646168/suppl/GSM7646168_GEX_60R.tar.gz

@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd "$HOME/Projects/APOE_TGP_scRNA_GSE237718"
+cd "$HOME/Projects/AD_Project"
+
+mkdir -p "$HOME/Projects/AD_Project/data/raw"
+mkdir -p "$HOME/Projects/AD_Project/logs"
 
 expected_size=5073592320
 current_size=0
