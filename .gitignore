@@ -1,2 +1,43 @@
-/data/
-/results/
+# Project data and generated results (at any depth)
+data/
+results/
+outputs/
+
+# Single-cell and spatial data artifacts
+*.h5
+*.h5ad
+*.h5seurat
+*.rds
+*.loom
+*.mtx
+*.mtx.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Archives and downloaded raw datasets
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Notebook/Python/R temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local environments, credentials, and editor state
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+.codex/
+.agents/
